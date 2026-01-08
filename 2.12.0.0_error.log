@@ -1,0 +1,37 @@
+2026-01-08T01:32:20.148091Z | Debug | ghc --numeric-version
+haskell-language-server version: 2.12.0.0 (GHC: 9.10.3) (PATH: /home/vscode/.ghcup/hls/2.12.0.0/lib/haskell-language-server-2.12.0.0/bin/haskell-language-server-wrapper)
+Tool versions found on the $PATH
+cabal:          Not found
+stack:          Not found
+ghc:            9.10.3
+
+Tool versions in your project
+ghc:            9.10.3
+No 'hie.yaml' found. Try to discover the project type!
+Run entered for haskell-language-server-wrapper(haskell-language-server-wrapper) Version 2.12.0.0 aarch64 ghc-9.10.3
+Current directory: /tmp/foo
+Operating system: linux
+Arguments: ["--lsp"]
+Cradle directory: /tmp/foo
+Cradle type: Default
+
+Tool versions found on the $PATH
+cabal:          Not found
+stack:          Not found
+ghc:            9.10.3
+
+
+Consulting the cradle to get project GHC version...
+2026-01-08T01:32:20.171427Z | Debug | ghc --numeric-version
+Project GHC version: 9.10.3
+haskell-language-server exe candidates: ["haskell-language-server-9.10.3","haskell-language-server"]
+Launching haskell-language-server exe at:/home/vscode/.ghcup/bin/haskell-language-server-9.10.3
+2026-01-08T01:32:20.225622Z | Debug | ghc -v0 -package-env=- -ignore-dot-ghci -e Control.Monad.join (Control.Monad.fmap System.IO.putStr System.Environment.getExecutablePath)
+2026-01-08T01:32:20.237396Z | Debug | ghc --print-libdir
+GHC ABIs don't match!
+
+Expected: Cabal-3.12.1.0:c3c2bb3474b213093bf312685d893062 Cabal-syntax-3.12.1.0:c9197a35002a33207bc730223c3f424d array-0.5.8.0:d42ecf2e06b0867971e8d8e919568209 base-4.20.2.0:0838574b8b4ed7dda474e22783683d11 binary-0.8.9.3:46b0d1d395c8358554f536b4c66eaef3 bytestring-0.12.2.0:cf403e1dd512ded9a865c776d59bc623 containers-0.7:35a3f39f837463318194a0badffc768f deepseq-1.5.0.0:86d105d10e1286c710826f09c6696b4e directory-1.3.8.5:03be18cbaf6148f0da467c12159fd1db exceptions-0.10.9:3615ab245ec49bc05f0e9232c2d0e655 filepath-1.5.4.0:fdf299ae599374f23e28ba8aa4023385 ghc-9.10.3:6592db1d90901c06bc2dbc5045f698d2 ghc-bignum-1.3:1cfec30a8faf882884376df7b171a2fb ghc-boot-9.10.3:1a8a1fcec9cc1a44c3a0abe4da2ab151 ghc-boot-th-9.10.3:9360fad84208e32e57e36e10902a88e0 ghc-compact-0.1.0.0:386c4353b3dafefea883633a00b02a11 ghc-experimental-9.1003.0:f39b312d53a2ba0f2d78699e7165bd08 ghc-heap-9.10.3:631942d9593b4e4d56168a2ddf6f0f0c ghc-internal-9.1003.0:d420d110456ca8f68c7413a4aed6f269 ghc-platform-0.1.0.0:c96529513fdc63d80bbefc86b9a41d87 ghc-prim-0.12.0:3e77a42d3771c7536157e3dc6752c1a4 ghc-toolchain-0.1.0.0:747d069011a591b41db3087f66c8c60e ghci-9.10.3:c9a284ce1cb90ef30e46fcc255dad9ec haskeline-0.8.2.1:07a167083b4ded70b3f29cb4de0bb45c hpc-0.7.0.2:3d0a08c5f71027ed447fb7c0652a7dd3 integer-gmp-1.1:51407eb0411e101ff5760235dcb4512d mtl-2.3.1:cd30809b825f6b3d5ff8172cfa3283aa os-string-2.0.7:9f6e08a198863aeac1d96683e3653748 parsec-3.1.18.0:0eb78f2eb754bc30490e421985787517 pretty-1.1.3.6:f95701492ea58efa261afa6284c8c444 process-1.6.26.1:ee8f017686ba0d86de40e495c7e15672 rts-1.0.2:5edd2534cebf817bbcc013adc117cf90 semaphore-compat-1.0.0:c7a3926306da19b61cef02c07b3564d1 stm-2.5.3.1:9a17feb8e29695dc8d2291e849ab185c system-cxx-std-lib-1.0:00000000000000000000000000000000 template-haskell-2.22.0.0:3e8f9bb1be9c113dc758f24b12fa88b4 terminfo-0.4.1.7:a518e8b8070a4dfef135c359d991c0ad text-2.1.3:f9534042a1292970330f6280c4f66424 time-1.12.2:b3c34656b29410f9854604c3926b27a1 transformers-0.6.1.1:49afa8fb522b7c7518b6bf84b01705b8 unix-2.8.7.0:6271288dd1b541ade4c11fc6c4d2c2ce xhtml-3000.2.2.1:72e0ef9854315008e39af454bba909d8
+Got:      Cabal-3.12.1.0:d18cb29244925f731556395afb67cf16 Cabal-syntax-3.12.1.0:47cdcd1327594ef6bd5cfb9dcd98d609 array-0.5.8.0:5c32fb74f337f23ecd351a4af39e43dc base-4.20.2.0:0838574b8b4ed7dda474e22783683d11 binary-0.8.9.3:a71f4794f7482b5e2600c972ab72f4e4 bytestring-0.12.2.0:05c83329f5bce713dcdcbb8c9910a8fe containers-0.7:64062f9afcddd530f416a29e0d877880 deepseq-1.5.0.0:bde136ebd3f65665c41197e49c1fe10d directory-1.3.8.5:4ba162b92d2a42594cc40d484a3a4a8a exceptions-0.10.9:ce0211c530a159126dfbdf3ee75dfbb6 filepath-1.5.4.0:ccbbed28e872a7139bdc36a176cdd2a6 ghc-9.10.3:c745c1b82c25b4818edfd5269b9ef737 ghc-bignum-1.3:1cfec30a8faf882884376df7b171a2fb ghc-boot-9.10.3:468082ef96dc0c1615a415a958c96a9f ghc-boot-th-9.10.3:6d395cdb756e3c49a3059a809e8fba41 ghc-compact-0.1.0.0:5d8bed8684216e57b96e0d63124702e9 ghc-experimental-9.1003.0:f39b312d53a2ba0f2d78699e7165bd08 ghc-heap-9.10.3:582f060bb88f3c9c0417dd11f9f77bb9 ghc-internal-9.1003.0:d420d110456ca8f68c7413a4aed6f269 ghc-platform-0.1.0.0:9c526a9b6562f306ffad804349c9ca6d ghc-prim-0.12.0:3e77a42d3771c7536157e3dc6752c1a4 ghc-toolchain-0.1.0.0:36d31fd4de167d22ca472851d91e1d3f ghci-9.10.3:a5e54e02a795e3819c3419bb607056d9 haskeline-0.8.2.1:b379ccc1640eca5e80d36518851f8909 hpc-0.7.0.2:b79c8ee52219f47f6ef9785d48592ba0 integer-gmp-1.1:7f903b56a30055faac72443767b7f7c9 mtl-2.3.1:5f26104d3a74c0265020d9fed3890a1f os-string-2.0.7:d65aa3635f45324948ccb8656192f35e parsec-3.1.18.0:9c2df6e1021f37704e012f80d2d76e92 pretty-1.1.3.6:8e56cde0d794f10e9eabe7861bec6413 process-1.6.26.1:b82115cda6c2543cfefb4693b3dd6380 rts-1.0.2:5edd2534cebf817bbcc013adc117cf90 semaphore-compat-1.0.0:6b67d875fa02e43599ddd73d7dade914 stm-2.5.3.1:3d8f99be6531e66840c23fbdfaa2ffa4 system-cxx-std-lib-1.0:00000000000000000000000000000000 template-haskell-2.22.0.0:228f064e16d73680b507fb7289311a72 terminfo-0.4.1.7:058f91135c5d0d503605681ec2dd0dbd text-2.1.3:c1beb1161fef863d688dec4d3091936a time-1.12.2:e701ca17d5346958fce5b00cb573e63b transformers-0.6.1.1:52df8de951b3223f9a2d4e9dcba36a9a unix-2.8.7.0:42dad7fc9ceb42c80009664f15a27d30 xhtml-3000.2.2.1:e628bcd27a7121ee9786da9c02e421cf
+Content-Length: 203
+
+{"jsonrpc":"2.0", "method":"window/showMessage", "params": {"type": 1, "message": "Couldn't find a working/matching GHC installation. Consider installing ghc-9.10.3 via ghcup or build HLS from source."}}

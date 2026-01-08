@@ -1,0 +1,113 @@
+2026-01-08T01:38:12.993668Z | Debug | ghc --numeric-version
+haskell-language-server version: 2.11.0.0 (GHC: 9.10.2) (PATH: /home/vscode/.ghcup/hls/2.11.0.0/lib/haskell-language-server-2.11.0.0/bin/haskell-language-server-wrapper)
+Tool versions found on the $PATH
+cabal:          Not found
+stack:          Not found
+ghc:            9.10.2
+
+Tool versions in your project
+ghc:            9.10.2
+No 'hie.yaml' found. Try to discover the project type!
+Run entered for haskell-language-server-wrapper(haskell-language-server-wrapper) Version 2.11.0.0 aarch64 ghc-9.10.2
+Current directory: /tmp/foo
+Operating system: linux
+Arguments: ["--lsp"]
+Cradle directory: /tmp/foo
+Cradle type: Default
+
+Tool versions found on the $PATH
+cabal:          Not found
+stack:          Not found
+ghc:            9.10.2
+
+
+Consulting the cradle to get project GHC version...
+2026-01-08T01:38:13.020882Z | Debug | ghc --numeric-version
+Project GHC version: 9.10.2
+haskell-language-server exe candidates: ["haskell-language-server-9.10.2","haskell-language-server"]
+Launching haskell-language-server exe at:/home/vscode/.ghcup/bin/haskell-language-server-9.10.2
+2026-01-08T01:38:13.102181Z | Debug | ghc -v0 -package-env=- -ignore-dot-ghci -e Control.Monad.join (Control.Monad.fmap System.IO.putStr System.Environment.getExecutablePath)
+2026-01-08T01:38:13.113108Z | Debug | ghc --print-libdir
+2026-01-08T01:38:13.663355Z | Info | haskell-language-server version: 2.11.0.0 (GHC: 9.10.2) (PATH: /home/vscode/.ghcup/hls/2.11.0.0/lib/haskell-language-server-2.11.0.0/bin/haskell-language-server-9.10.2)
+2026-01-08T01:38:13.664408Z | Info | Directory: /tmp/foo
+2026-01-08T01:38:13.664483Z | Info | Starting (haskell-language-server) LSP server...
+  GhcideArguments {argsCommand = LSP, argsCwd = Nothing, argsShakeProfiling = Nothing, argsTesting = False, argsExamplePlugin = False, argsLogLevel = Info, argsLogFile = Nothing, argsLogStderr = True, argsLogClient = False, argsThreads = 0, argsProjectGhcVersion = False}
+  PluginIds: [ pragmas-suggest
+             , pragmas-completion
+             , ghcide-code-actions-bindings
+             , cabalHaskellIntegration
+             , ghcide-extend-import-action
+             , stylish-haskell
+             , explicit-fields
+             , ghcide-code-actions-type-signatures
+             , ghcide-code-actions-fill-holes
+             , stan
+             , changeTypeSignature
+             , ghcide-code-actions-imports-exports
+             , cabal-fmt
+             , notes
+             , ghcide-completions
+             , eval
+             , ghcide-type-lenses
+             , cabal
+             , overloaded-record-dot
+             , gadt
+             , LSPRecorderCallback
+             , importLens
+             , codeRange
+             , class
+             , ormolu
+             , qualifyImportedNames
+             , ghcide-hover-and-symbols
+             , alternateNumberFormat
+             , rename
+             , moduleName
+             , semanticTokens
+             , fourmolu
+             , cabal-gild
+             , callHierarchy
+             , ghcide-core
+             , explicit-fixity
+             , pragmas-disable ]
+2026-01-08T01:38:13.668761Z | Info | Logging heap statistics every 60.00s
+ 2026-01-08T01:38:13.674026Z | Info | Starting LSP server...
+  If you are seeing this in a terminal, you probably should have run WITHOUT the --lsp option!
+  PluginIds: [ pragmas-suggest
+             , pragmas-completion
+             , ghcide-code-actions-bindings
+             , cabalHaskellIntegration
+             , ghcide-extend-import-action
+             , stylish-haskell
+             , explicit-fields
+             , ghcide-code-actions-type-signatures
+             , ghcide-code-actions-fill-holes
+             , stan
+             , changeTypeSignature
+             , ghcide-code-actions-imports-exports
+             , cabal-fmt
+             , notes
+             , ghcide-completions
+             , eval
+             , ghcide-type-lenses
+             , cabal
+             , overloaded-record-dot
+             , gadt
+             , LSPRecorderCallback
+             , importLens
+             , codeRange
+             , class
+             , ormolu
+             , qualifyImportedNames
+             , ghcide-hover-and-symbols
+             , alternateNumberFormat
+             , rename
+             , moduleName
+             , semanticTokens
+             , fourmolu
+             , cabal-gild
+             , callHierarchy
+             , ghcide-core
+             , explicit-fixity
+             , pragmas-disable ]
+2026-01-08T01:38:13.674554Z | Info | Starting server
+2026-01-08T01:38:13.674789Z | Error | Got EOF
